@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+venv/
+.vscode/
+.streamlit/secrets.toml
+
+# Generated exports
+*_clustered*.csv
+*_segments*.csv
+*_export*.csv
