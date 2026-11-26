@@ -331,7 +331,7 @@ with st.container(border=True):
                 icon=":material/auto_awesome:",
                 disabled=bool((cluster_labels == -1).all()),
             ):
-                with st.spinner("Summarizing each segment with llama3.2..."):
+                with st.spinner("Naming all segments with llama3.2..."):
                     try:
                         named_summary = name_clusters(source_data, cluster_labels)
                         st.session_state.cluster_summary = named_summary
